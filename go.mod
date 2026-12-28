@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/tealeg/xlsx/v3 v3.3.13
-	github.com/urfave/cli/v3 v3.16.3
+	github.com/urfave/cli/v3 v3.17.1
 	golang.org/x/sync v0.25.0
 )
 

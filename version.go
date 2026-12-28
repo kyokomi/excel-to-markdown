@@ -1,4 +1,4 @@
 package main
 
 // Version はビルド時に goreleaser の ldflags で上書きされる
-var Version = "0.2.1"
+var Version = "0.2.2"
